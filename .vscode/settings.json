@@ -1,0 +1,16 @@
+{
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#78350F",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#451A03",
+    "titleBar.inactiveForeground": "#FFFFFF",
+    "activityBar.background": "#78350F",
+    "activityBar.foreground": "#FFFFFF",
+    "activityBar.inactiveForeground": "#FED7AA",
+    "statusBar.background": "#451A03",
+    "statusBar.foreground": "#FFFFFF",
+    "statusBar.debuggingBackground": "#451A03",
+    "statusBar.debuggingForeground": "#FFFFFF"
+  },
+  "window.title": "◆ Granada — seo-agent"
+}
